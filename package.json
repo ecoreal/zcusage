@@ -1,20 +1,22 @@
 {
   "name": "zcusage",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Usage, cost & performance analytics for ZCode agents — reads your local session SQLite, zero dependencies, nothing leaves your machine.",
   "type": "module",
   "engines": {
     "node": ">=24.4.0"
   },
   "bin": {
-    "zcusage": "dist/cli.js"
+    "zcusage": "bin/zcusage.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "bin"
   ],
   "scripts": {
     "dev": "node esbuild.config.mjs",
     "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "prepare": "npm run build",
     "test": "vitest run",
     "test:watch": "vitest"
   },

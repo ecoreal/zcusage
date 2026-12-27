@@ -23,6 +23,8 @@ tool calls               5,014
   network calls          253
 ```
 
+<img src="docs/demo.gif" alt="Terminal recording: zcusage daily prints per-day token and cost totals, zcusage model breaks usage down per model with latency and reliability, from a ZCode session database" width="100%">
+
 ## Why
 
 ccusage proved people want to know what their coding agent spends. ZCode already records *richer* telemetry than Claude Code does — request-level token counts, cache traffic, time-to-first-token, retries, error taxonomy, and a full tool-call ledger with `destructive` / `network` / `read-only` flags — but ships no analyzer for it. zcusage is that analyzer.
