@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3.0 — Unreleased
+## 0.3.0 — 2026-12-27
 
 - **Installs straight from Git.** The bundled `dist/cli.js` is committed, so `npm install -g github:ecoreal/zcusage` (and `npx github:ecoreal/zcusage`) work before the first registry release; CI fails if `dist/` is stale (`npm run build:check`).
 - **No startup noise.** The `node:sqlite` experimental warning is filtered in the new `bin/zcusage.js` entry point; other warnings are still shown.
