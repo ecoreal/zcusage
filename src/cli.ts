@@ -14,7 +14,8 @@ import {
 import { renderTable, fmtInt, fmtTokens, fmtCost, fmtDuration, fmtTimestamp, truncate } from './format.js';
 import type { UsageRow, ToolRow, Totals, ProjectRow } from './types.js';
 
-const VERSION = '0.2.0';
+import pkg from '../package.json';
+const VERSION: string = pkg.version;
 
 const USAGE = `zcusage — usage, cost & performance analytics for ZCode agents
 
